@@ -1,0 +1,13 @@
+Person constructor called
+Student constructor called
+Researcher constructor called
+
+--- Complete Profile ---
+Name          : Ananya
+Age           : 23
+Roll No       : CS101
+Course        : M.Tech CSE
+Research Area : Machine Learning
+
+--- Invalid age test ---
+Error: Age must be positive, got -5
